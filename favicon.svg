@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Bang Tick Boom logo">
+  <!-- A comic "boom" burst with a clock face: bang (burst), tick (clock), boom (the shape itself). -->
+  <polygon fill="#ff4b2b" stroke="#16121f" stroke-width="5" stroke-linejoin="round"
+    points="60,4 70,30 96,14 88,42 116,46 92,62 112,84 84,82 86,112 64,92 46,116 42,88 14,100 28,74 4,62 30,50 12,26 40,32 44,6 54,28"/>
+  <circle cx="60" cy="60" r="25" fill="#fbf8f3" stroke="#16121f" stroke-width="5"/>
+  <line x1="60" y1="60" x2="60" y2="44" stroke="#16121f" stroke-width="5" stroke-linecap="round"/>
+  <line x1="60" y1="60" x2="71" y2="66" stroke="#16121f" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="60" cy="60" r="3.5" fill="#ff4b2b"/>
+</svg>
