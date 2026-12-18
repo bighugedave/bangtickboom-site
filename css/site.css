@@ -58,7 +58,7 @@ p { margin: 0 0 1em; }
 
 .site-footer { border-top: var(--line); margin-top: 80px; padding-block: 28px; font-size: 0.95rem; color: var(--ink-soft); }
 .site-footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 28px; justify-content: space-between; }
-.site-footer nav { display: flex; gap: 20px; }
+.site-footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
 
 /* ---------- shared pieces ---------- */
 
@@ -162,6 +162,7 @@ p { margin: 0 0 1em; }
 .gallery-arrow:disabled { opacity: 0; pointer-events: none; }
 @media (prefers-reduced-motion: reduce) { .screens { scroll-behavior: auto; } }
 .screens img { width: 240px; flex: none; border: var(--line); border-radius: 26px; box-shadow: var(--shadow); scroll-snap-align: start; background: var(--card); }
+.screens.wide img { width: min(560px, 80vw); height: auto; border-radius: 18px; }   /* landscape games */
 
 .features { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 22px; }
 .features .card { padding: 22px 24px; }
