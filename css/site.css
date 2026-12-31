@@ -134,7 +134,7 @@ p { margin: 0 0 1em; }
 .game-hero > div { min-width: 0; }
 .game-hero .icon { width: 160px; height: 160px; border-radius: 36px; border: var(--line); box-shadow: var(--shadow); }
 .game-hero .tagline { font-size: 1.3rem; color: var(--ink-soft); margin-bottom: 18px; }
-.stores { display: flex; flex-wrap: wrap; gap: 12px; }
+.stores { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 
 /* Screenshot gallery: a swipeable row with ‹ › arrow buttons (js/gallery.js) instead of a scrollbar. */
 .gallery { position: relative; }
